@@ -1,0 +1,6 @@
+{
+  "name": "Daily Expenses",
+  "description": "Polished offline-first daily expenses record and reporting with secure local storage, CSV/PDF export, and JSON local backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
